@@ -38,7 +38,7 @@ Another example, Microsoft Visual C++ version 4.2 added a pragma to reduce compi
     #pragma once
     #endif
 
-The macros contained in these pages have been obtained through vendor documentation, the [defines script](http://predef.sourceforge.net/defines.txt), contributors, and third-party source code. No guarantee about the correctness of the macros is given.
+The macros contained in these pages have been obtained through vendor documentation, the [defines script](https://github.com/predef/predef/blob/master/scripts/defines.txt), contributors, and third-party source code. No guarantee about the correctness of the macros is given.
 
 An often-used alternative is [Autoconf](http://www.gnu.org/software/autoconf/), which is a more powerful tool to examine various types of features, including compilation options. However, Autoconf is fairly Unix-centric, and requires a Unix layer on other platforms (e.g. Cygwin on Windows). Other alternatives are [Buildtool](http://buildtool.sourceforge.net/), [CMake](http://www.cmake.org/), [SCons](http://www.scons.org/), [PMK](http://pmk.sourceforge.net/), [Jam](http://www.perforce.com/jam/jam.html), [Ant](http://ant.apache.org/), and [Bakefile](http://bakefile.sourceforge.net/).
 
